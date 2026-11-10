@@ -1,69 +1,78 @@
 <div align="center">
 
-# Hi 👋, I'm Youssef Tarek
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:00D9FF&height=200&section=header&text=Youssef%20Tarek&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20.NET%20Developer&descAlignY=58&descSize=20" width="100%"/>
 
-### Full Stack .NET Developer | Front-End Developer
+<h3>Full Stack .NET Developer | Front-End Developer</h3>
 
-I'm a passionate developer interested in building modern, responsive, and scalable web applications.
-
-I enjoy turning ideas into real-world applications using .NET technologies and modern front-end tools.
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Full+Stack+.NET+Developer;ASP.NET+Core+Developer;Front-End+Developer;Building+Modern+Web+Applications" alt="Typing SVG" />
 
 <br>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Full+Stack+.NET+Developer;Front-End+Developer;C%23+%7C+ASP.NET+Core;Building+Modern+Web+Applications" alt="Typing SVG" />
-
-<br><br>
-
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" width="45%" />
-
-<br><br>
-
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=00D9FF)
+<img src="https://komarev.com/ghpvc/?username=YoussefTarek420&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS" />
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 👨‍💻 I'm **Youssef Tarek**, a Full Stack .NET Developer.
+Hello! I'm **Youssef Tarek**, a passionate Full Stack .NET Developer and Front-End Developer.
+
 - 🎓 Computer Science Student – Faculty of Science.
-- 💻 Specialized in **Full Stack .NET Development & Front-End Development**.
-- 🌱 Currently improving my skills in .NET and modern web technologies.
-- 🎯 Passionate about writing clean code and building practical solutions.
-- ⚡ Always learning, building, and exploring new technologies.
+- 💻 Specialized in Full Stack .NET Development.
+- ⚙️ Backend Development using C# and ASP.NET Core.
+- 🎨 Front-End Development using HTML, CSS, and JavaScript.
+- 🗄️ Working with SQL Server and Entity Framework Core.
+- 🚀 Interested in building scalable and responsive web applications.
+- 🌱 Always learning and improving my development skills.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Tech Stack & Technologies
 
 ### 💻 Programming Languages
 
-<p>
+<p align="left">
 <img src="https://skillicons.dev/icons?i=cs,js,html,css" />
 </p>
 
-### ⚙️ Frameworks & Technologies
+### ⚙️ Backend Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=dotnet,visualstudio,vscode" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=dotnet,visualstudio" />
 </p>
+
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![LINQ](https://img.shields.io/badge/LINQ-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+
+### 🎨 Front-End Development
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
+
+![Responsive Design](https://img.shields.io/badge/Responsive_Design-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white)
 
 ### 🗄️ Database
 
-<p>
+<p align="left">
 <img src="https://skillicons.dev/icons?i=mysql,sqlite" />
 </p>
 
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
 ### 🔧 Tools & Platforms
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,postman,figma" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,visualstudio,figma" />
 </p>
 
 ---
 
-## 📚 What I Work With
+## 💡 My Developer Mindset
 
 ```csharp
 public class YoussefTarek
@@ -72,29 +81,28 @@ public class YoussefTarek
 
     public string Role = "Full Stack .NET Developer";
 
-    public string[] Specializations =
-    {
-        "Full Stack .NET Development",
-        "Front-End Development",
-        "Responsive Web Design"
-    };
-
-    public string[] Technologies =
+    public string[] Skills =
     {
         "C#",
-        ".NET",
         "ASP.NET Core",
+        "Entity Framework Core",
+        "SQL Server",
         "HTML",
         "CSS",
         "JavaScript",
-        "SQL"
+        "RESTful APIs",
+        "LINQ"
     };
 
-    public string CurrentGoal =
-        "Building professional web applications";
+    public string[] Goals =
+    {
+        "Write Clean Code",
+        "Build Scalable Applications",
+        "Learn New Technologies",
+        "Become a Better Developer"
+    };
 
-    public string Mindset =
-        "Learn, Build, Improve, Repeat";
+    public string Motto = "Learn. Build. Improve. Repeat.";
 }
 ```
 
@@ -104,13 +112,13 @@ public class YoussefTarek
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YoussefTarek420&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefTarek420&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br><br>
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=YoussefTarek420&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -120,22 +128,34 @@ public class YoussefTarek
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/YoussefTarek420">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<a href="mailto:YOUR_EMAIL">
+<a href="https://www.linkedin.com/in/youssef-tarek-0aa05b359/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:youssef4220840@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br><br>
 
-### 💡 "Great things are built one line of code at a time."
+📧 **Email:** youssef4220840@gmail.com
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00D9FF&height=100&section=footer" width="100%" />
+💼 **LinkedIn:** Youssef Tarek
+
+🐙 **GitHub:** YoussefTarek420
+
+</div>
+
+---
+
+<div align="center">
+
+### 💻 "First, solve the problem. Then, write the code."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:141E30&height=120&section=footer" width="100%"/>
 
 </div>
